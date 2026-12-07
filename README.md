@@ -2,29 +2,31 @@
 
 I'm a developer and student, and this is an overview of my projects.
 
-### Coming Soon
-- [friendly_FOSS_weather](https://github.com/Fallen-debug/friendly_FOSS_weather) **(Private / WIP)** - Building an entirely open-source and intuitive Weather app (apk for mobile), mainly utilizing Streamlit and Open-Meteo API to provide weather data (current/hourly/daily) and packaging it into modular widgets, giving advanced recommendations and a minigame for your selected location. Additional features will be interactive, vector-based heat and wind maps with particle simulations as well as a fully customisable homepage to match the user's needs. All user-data stays local on your device for total privacy.
+### Featured Projects
+[NAVIS](https://github.com/TuBerlin-Projekt-Medienerstellung/StudiKompass) -
+A TU Berlin project where I act as the Fullstack Technical Lead, with a primary focus as Lead Backend Developer, and Data Architect.
+Key contributions include managing the primary database, engineering a Dockerized async ETL pipeline in Python, implementing ML features, overseeing DevOps, and mentoring the team on development workflows and strategies. I also focus on improving UX and establishing clear policies regarding user privacy, data processing, and forum guidelines (a semi-automatic administration and reporting workflow is now available).
 
+My responsibilities also include architecting the web app's structure and components as well as their interactions, conducting code reviews, and engaging testers to collect feedback for continuous UX improvements.
+
+Main tools: TS (+ fuse.js, next.js app), Supabase with postgresql, Python(Sentence_transformers, KeyBERT (Pytorch), complex async fetching and threading, Docker), university database endpoints, CI/CD pipelines, Tailwindcss, Wikidata (SPARQL), Vercel
+
+### Current Projects
+- [friendly_FOSS_weather](https://github.com/Fallen-debug/friendly_FOSS_weather) **(Private / WIP)** - Building an entirely open-source and intuitive Weather app (apk for mobile), mainly utilizing Streamlit and Open-Meteo API to provide weather data (current/hourly/daily) and packaging it into modular widgets, giving advanced recommendations and a minigame for your selected location. Additional features will be interactive, vector-based heat and wind maps with particle simulations as well as a fully customisable homepage to match the user's needs. All user-data stays local on your device for total privacy.
   
 - **Project Sleepy.io:** Refactoring my existing full-stack web app project (Flask, Python, SQL, HTML/CSS/JS). 
 The application features a sleep quality interactive test for self-assessment and an NLTK chatbot (built with Rake and Sentence Transformers, transformers, spaCy and NumPy) capable of Google searches for additional functionality and user assistance.
 The current updates focus heavily on bug fixes and implementing defensive programming and improving architecture.
 
 
-### My Current Projects
-* [NAVIS](https://github.com/TuBerlin-Projekt-Medienerstellung/StudiKompass) -
-A TU Berlin project where I act as the Fullstack Technical Lead, with a primary focus as Lead Backend Developer, and Data Architect.
-Key contributions include managing the primary database, engineering a Dockerized async ETL pipeline in Python, implementing ML features, overseeing DevOps, and mentoring the team on development workflows and strategies. I also focus on improving UX and establishing clear policies regarding user privacy, data processing, and forum guidelines (a semi-automatic administration and reporting workflow is now available).
+### Coming Soon
+- **Me_Locally** - Building an all-in-one open-source local AI tool and GUI that enables selecting, downloading, and customizing open models that fit your setup.
 
-My responsibilities also include architecting the web app's structure and components as well as their interactions, conducting code reviews, and engaging testers to collect feedback for continuous UX improvements.
-
-I am currently tasked with deploying the application to a university VM.
-
-Main tools: TS (+ fuse.js, next.js app), Supabase with postgresql, Python(Sentence_transformers, KeyBERT (Pytorch), complex async fetching and threading, Docker), university database endpoints, CI/CD pipelines, Tailwindcss, Wikidata (SPARQL), Vercel
+### Other Projects
 
 * [Photo_editor_Py](https://github.com/Fallen-debug/Photo_editor_Py) - A retro-style GUI application built with Tkinter and Numpy with a released executable
 * [Python_soundboard](https://github.com/Fallen-debug/Python_soundboard) - A tool for generating, manipulating and filtering sound waves
-* [Hangman_Minigame](https://github.com/Fallen-debug/Hangman_Minigame) - . A Hangman game variation with Matplotlib - "Ticking Timebomb"
+* [Hangman_Minigame](https://github.com/Fallen-debug/Hangman_Minigame) - A Hangman game variation with Matplotlib - "Ticking Timebomb"
 * [website_task-practise](https://github.com/Fallen-debug/website_task-practise) - A responsive website migrated from GitLab
 
 
